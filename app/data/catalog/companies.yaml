@@ -58,10 +58,6 @@ companies:
     providers:
       greenhouse: scaleai
     tags: [ai, b2b, late-stage]
-  - canonical_name: Ramp
-    providers:
-      greenhouse: rampnetwork
-    tags: [fintech, b2b, late-stage]
   - canonical_name: Anthropic
     providers:
       greenhouse: anthropic
@@ -140,10 +136,6 @@ companies:
     providers:
       greenhouse: mongodb
     tags: [dev-tools, infra, b2b, public]
-  - canonical_name: Plaid
-    providers:
-      lever: plaid
-    tags: [fintech, infra, b2b, late-stage]
   - canonical_name: Twilio
     providers:
       greenhouse: twilio
@@ -192,10 +184,6 @@ companies:
     providers:
       ashby: langchain
     tags: [ai, dev-tools, b2b, early-stage]
-  - canonical_name: Mistral AI
-    providers:
-      lever: mistral
-    tags: [ai, b2b, late-stage]
   - canonical_name: Perplexity
     providers:
       ashby: perplexity
@@ -256,10 +244,6 @@ companies:
     providers:
       ashby: elevenlabs
     tags: [ai, b2c, b2b, late-stage]
-  - canonical_name: Cursor
-    providers:
-      ashby: cursor
-    tags: [ai, dev-tools, b2c, b2b, late-stage]
   - canonical_name: Lambda
     providers:
       ashby: lambda
@@ -342,10 +326,6 @@ companies:
     providers:
       lever: palantir
     tags: [infra, b2b, public]
-  - canonical_name: HubSpot
-    providers:
-      greenhouse: hubspot
-    tags: [b2b, public]
   - canonical_name: Match Group
     providers:
       lever: matchgroup
@@ -359,10 +339,6 @@ companies:
     providers:
       greenhouse: monzo
     tags: [fintech, b2c, late-stage]
-  - canonical_name: Marqeta
-    providers:
-      greenhouse: marqeta
-    tags: [fintech, infra, b2b, public]
   - canonical_name: Bill.com
     providers:
       greenhouse: billcom
